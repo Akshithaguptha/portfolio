@@ -34,7 +34,16 @@ footer{padding:28px 0;color:var(--muted);font-size:.86rem;border-top:1px solid v
 .sample-reel{background:linear-gradient(135deg,#261c4b,#8c5ab8 55%,#e27cb4);color:#fff}
 .sample-reel strong{font-family:Georgia,serif;font-size:2rem;line-height:.95;text-align:center;z-index:1}.sample-reel .play{position:absolute;top:12px;right:15px;border:1px solid #fff9;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:.8rem}.reel-line{height:3px;width:65%;background:linear-gradient(90deg,#ff9bd8,#fff);border-radius:5px}
 
-@media(max-width:760px){.nav{align-items:flex-start;gap:14px;flex-direction:column}.navlinks{gap:14px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:60px 0}.visual{min-height:260px}.grid{grid-template-columns:1fr 1fr}.about,.project-list{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}}
+
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.media-card{background:linear-gradient(145deg,var(--panel),#12101b);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.media-card img{width:100%;height:290px;display:block;object-fit:cover;background:#100d17}
+.media-card video{width:100%;height:290px;display:block;object-fit:contain;background:#08070d}
+.media-copy{padding:18px}.media-copy h3{margin:0 0 8px}.media-copy p{margin:0;color:var(--muted)}
+.media-label{display:inline-block;margin-top:12px;font-size:.78rem;color:#f3c6e5;background:#30213e;border:1px solid #59416b;padding:5px 10px;border-radius:999px}
+@media(max-width:760px){.media-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.media-grid{grid-template-columns:1fr}.media-card img,.media-card video{height:auto;max-height:520px}}
+\n@media(max-width:760px){.nav{align-items:flex-start;gap:14px;flex-direction:column}.navlinks{gap:14px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:60px 0}.visual{min-height:260px}.grid{grid-template-columns:1fr 1fr}.about,.project-list{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}}
 @media(max-width:480px){.grid{grid-template-columns:1fr}.hero h1{letter-spacing:-1.5px}.contact{padding:25px}}
 </style>
 </head>
@@ -75,46 +84,23 @@ footer{padding:28px 0;color:var(--muted);font-size:.86rem;border-top:1px solid v
 </section>
 
 <section class="wrap" id="creative">
-  <div class="section-head"><div class="eyebrow">Creative corner</div><h2>Selected design concepts</h2><p>A mini showcase of the kinds of visual content I enjoy creating. These are self-initiated sample concepts, not client commissions.</p></div>
-  <div class="grid">
-    <article class="card work-card">
-      <div class="art sample-vibe"><span class="mini-label">MOODBOARD SERIES</span><strong>GOOD<br>VIBES<br>ONLY <i>♡</i></strong><small>choose joy • every day</small></div>
-      <div class="work-copy"><h3>Social media creative</h3><p class="muted">A bright, friendly quote-post concept with a soft floral palette.</p><div class="tags"><span class="tag">Canva concept</span><span class="tag">Social media</span></div></div>
-    </article>
-    <article class="card work-card">
-      <div class="art sample-dream"><span class="mini-label">MOTIVATION • 01</span><strong>DREAM<br><em>BIG.</em></strong><small>Start where you are. Keep going.</small><span class="sun"></span></div>
-      <div class="work-copy"><h3>Motivational poster</h3><p class="muted">A bold typographic poster concept using a sunset-inspired gradient.</p><div class="tags"><span class="tag">Poster design</span><span class="tag">Typography</span></div></div>
-    </article>
-    <article class="card work-card">
-      <div class="art sample-bday"><span class="mini-label">CELEBRATION TEMPLATE</span><strong>HAPPY<br>BIRTHDAY!</strong><span class="cake">🎂</span><small>make a wish • celebrate you</small></div>
-      <div class="work-copy"><h3>Celebration design</h3><p class="muted">A cheerful birthday post template for a personal or social page.</p><div class="tags"><span class="tag">Canva concept</span><span class="tag">Digital design</span></div></div>
-    </article>
-  </div>
-  <div class="grid" style="margin-top:18px">
-    <article class="card work-card">
-      <div class="art sample-brand"><span class="brand-orbit">a</span><strong> AURA<br><small>CREATIVE STUDIO</small></strong><span class="mini-label">BRAND IDENTITY CONCEPT</span></div>
-      <div class="work-copy"><h3>Brand identity direction</h3><p class="muted">A fictional creative-studio identity exploring a simple mark, contrast and visual consistency.</p><div class="tags"><span class="tag">Branding concept</span><span class="tag">Layout</span></div></div>
-    </article>
-    <article class="card work-card">
-      <div class="art sample-sale"><span class="mini-label">WEEKEND SPECIAL</span><strong>FRESH<br>FINDS.</strong><b>UP TO 30% OFF</b><small>Discover something lovely</small></div>
-      <div class="work-copy"><h3>Promotional banner</h3><p class="muted">A sample retail promotion layout designed to make the offer easy to notice.</p><div class="tags"><span class="tag">Banner design</span><span class="tag">Visual hierarchy</span></div></div>
-    </article>
-    <article class="card work-card">
-      <div class="art sample-reel"><span class="play">▶</span><strong>STORIES<br>IN MOTION</strong><small>SHORT-FORM VIDEO • SAMPLE COVER</small><span class="reel-line"></span></div>
-      <div class="work-copy"><h3>Reel / video cover</h3><p class="muted">A cover concept for a short-form edit. Add your own InShot or VN video when ready.</p><div class="tags"><span class="tag">InShot</span><span class="tag">VN Video Editor</span></div></div>
-    </article>
-  </div>
-  <p class="note">These are illustrative portfolio concepts created for this website to demonstrate different design directions. Replace or supplement them with your own original work as you build your collection.</p>
+  <div class="section-head"><div class="eyebrow">My original work</div><h2>Creative artwork</h2><p>A selection from my own visual creations. I enjoy expressive silhouettes, warm lighting and storytelling through imagery.</p></div>
+  <div class="media-grid"><article class="media-card">
+    <img src="assets/radha-krishna-silhouette.jpg" alt="Golden silhouette artwork showing Radha and Krishna dancing within a curved illuminated frame" loading="lazy">
+    <div class="media-copy"><h3>Radha–Krishna silhouette artwork</h3><p>A warm devotional composition using silhouettes, dramatic light and a curved frame to create a storybook mood.</p><span class="media-label">Digital artwork</span></div>
+  </article></div>
 </section>
 
 <section class="wrap" id="video">
-  <div class="section-head"><div class="eyebrow">Stories in motion</div><h2>Video editing showcase</h2><p>A space for short-form edits, transitions, photo-video stories and reels made with InShot and VN.</p></div>
-  <div class="grid">
-    <article class="card"><div class="art sample-reel" style="border-radius:14px;min-height:170px"><span class="play">▶</span><strong>MEMORIES<br>IN FRAMES</strong><small>PHOTO STORY • COVER CONCEPT</small></div><h3>Photo story edit</h3><p class="muted">A sample cover for a personal photo montage.</p></article>
-    <article class="card"><div class="art sample-dream" style="border-radius:14px;min-height:170px"><span class="play">▶</span><strong>ONE DAY<br>AT A TIME</strong><small>MINI VLOG • COVER CONCEPT</small></div><h3>Mini vlog / reel</h3><p class="muted">A sample visual direction for a short lifestyle video.</p></article>
-    <article class="card"><div class="art sample-brand" style="border-radius:14px;min-height:170px"><span class="play">▶</span><strong>MAKE IT<br>MATTER</strong><small>CREATIVE EDIT • COVER CONCEPT</small></div><h3>Creative transitions</h3><p class="muted">A sample cover for a transition-focused edit.</p></article>
+  <div class="section-head"><div class="eyebrow">Stories in motion</div><h2>Video editing showcase</h2><p>My uploaded short-form edits, visual stories and animated invitation-style work. Tap play to watch each video.</p></div>
+  <div class="media-grid">
+    <article class="media-card"><video controls playsinline preload="metadata" poster="assets/21307-poster.jpg"><source src="assets/21307.mp4" type="video/mp4"></video><div class="media-copy"><h3>Visual storytelling montage</h3><p>A short visual edit combining illustrated scenes and atmospheric transitions.</p><span class="media-label">Video edit</span></div></article>
+    <article class="media-card"><video controls playsinline preload="metadata" poster="assets/20968-poster.jpg"><source src="assets/20968.mp4" type="video/mp4"></video><div class="media-copy"><h3>Golden-hour nature edit</h3><p>A calm, cinematic-style sequence featuring a moonlit silhouette and beach imagery.</p><span class="media-label">Visual mood edit</span></div></article>
+    <article class="media-card"><video controls playsinline preload="metadata" poster="assets/20929-poster.jpg"><source src="assets/20929.mp4" type="video/mp4"></video><div class="media-copy"><h3>Celebration invitation edits</h3><p>Animated invitation-style visuals with decorative layouts and celebratory details.</p><span class="media-label">Invitation design</span></div></article>
+    <article class="media-card"><video controls playsinline preload="metadata" poster="assets/20687-poster.jpg"><source src="assets/20687.mp4" type="video/mp4"></video><div class="media-copy"><h3>Romantic short-form edit</h3><p>A short romantic visual edit built around imagery and scene changes.</p><span class="media-label">Short-form video</span></div></article>
+    <article class="media-card"><video controls playsinline preload="metadata" poster="assets/20442-poster.jpg"><source src="assets/20442.mp4" type="video/mp4"></video><div class="media-copy"><h3>Animated couple story edit</h3><p>A visual story edit using animated scenes arranged into a short sequence.</p><span class="media-label">Story edit</span></div></article>
   </div>
-  <p class="note">Video covers are concept artwork, not playable videos. Add links or upload finished edits when you have them.</p>
+  <p class="note">Videos are optimized copies of the files you uploaded so they load more easily on mobile.</p>
 </section>
 
 <section class="wrap" id="projects">
